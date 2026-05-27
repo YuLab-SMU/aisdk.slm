@@ -1,0 +1,19 @@
+Package: aisdk.slm
+Title: Local Small Language Model Inference for the 'aisdk' Ecosystem
+Version: 0.1.0
+Authors@R: person("Yonghe", "Xia", , "xiayh17@gmail.com", role = c("aut", "cre"))
+Description: Local small language model (SLM) inference backend for the 'aisdk'
+    toolkit. Provides a self-contained engine for running quantized 'GGUF'
+    models and 'ONNX'/'torch' models on local hardware, model discovery, and
+    weight downloading. Designed to plug into the 'aisdk' ecosystem while
+    remaining usable on its own.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: R6, rlang, processx, parallel, tools, utils
+Suggests: torch, onnx, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/YuLab-SMU/aisdk.slm
+BugReports: https://github.com/YuLab-SMU/aisdk.slm/issues
+Depends: R (>= 4.1.0)
